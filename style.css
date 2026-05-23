@@ -1,0 +1,46 @@
+body{
+font-family: Arial;
+background:#f4f4f4;
+text-align:center;
+}
+
+h1{
+color:#333;
+}
+
+table{
+margin:auto;
+border-collapse:collapse;
+width:50%;
+background:white;
+}
+
+th,td{
+padding:10px;
+border:1px solid #ddd;
+}
+
+th{
+background:#333;
+color:white;
+}
+
+button{
+padding:10px 20px;
+margin-top:20px;
+background:#28a745;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background:#218838;
+}
+
+a{
+display:block;
+margin-top:20px;
+text-decoration:none;
+color:blue;
+}

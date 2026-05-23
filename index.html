@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cafe Menu</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<h1>☕ Welcome to Python Cafe</h1>
+
+<form action="/bill" method="POST">
+
+<table>
+<tr>
+<th>Item</th>
+<th>Price</th>
+<th>Quantity</th>
+</tr>
+
+{% for item, price in menu.items() %}
+<tr>
+<td>{{item}}</td>
+<td>₹{{price}}</td>
+<td><input type="number" name="{{item}}" min="0" value="0"></td>
+</tr>
+{% endfor %}
+
+</table>
+
+<button type="submit">Generate Bill</button>
+
+</form>
+
+</body>
+</html>
